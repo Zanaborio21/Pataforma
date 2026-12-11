@@ -2,7 +2,7 @@ import axios from 'axios';
 import Swal from 'sweetalert2';
 
 const api = axios.create({
-  baseURL: 'https://kyle-biological-convention-note.trycloudflare.com/api',
+  baseURL: 'https://chem-beneath-carol-walked.trycloudflare.com/api',
 });
 
 api.interceptors.request.use((config) => {
